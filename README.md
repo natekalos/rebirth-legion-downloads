@@ -8,6 +8,7 @@ You are a mage. Summon your legion, fight waves and bosses, then choose: bring t
 
 - **[Download for Mac](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac.zip)** (72 MB, Apple Silicon and Intel)
 - **[Download for Windows](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-windows.zip)** (49 MB, 64-bit)
+- **[Download for Linux](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-linux.tar.gz)** (40 MB, 64-bit Intel or AMD)
 
 ## Install on a Mac
 
@@ -20,6 +21,12 @@ You are a mage. Summon your legion, fight waves and bosses, then choose: bring t
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open **RebirthLegion.exe** in the extracted folder.
 3. If you see "Windows protected your PC", press **More info**, then **Run anyway**. This early build is not signed yet.
+
+## Install on Linux
+
+1. Extract the downloaded file.
+2. Open **RebirthLegion.x86_64** in the extracted folder.
+3. If it doesn't start, open a terminal in that folder and run `chmod +x RebirthLegion.x86_64`, then `./RebirthLegion.x86_64`.
 
 ## Controls
 

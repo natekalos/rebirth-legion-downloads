@@ -4,19 +4,29 @@ You are a mage. Summon your legion, fight waves and bosses, then choose: bring t
 
 ![Title screen](images/title.png)
 
-## Download (version 0.5.0)
+## Download (version 0.6.0)
 
-- **[Download for Mac with an Apple chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac.zip)** (77 MB, M1 or later)
-- **[Download for Mac with an Intel chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac-intel.zip)** (80 MB)
-- **[Download for Windows](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-windows.zip)** (86 MB, 64-bit)
-- **[Download for Linux](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-linux.tar.gz)** (77 MB, 64-bit Intel or AMD)
+- **[Download for Mac with an Apple chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac.zip)** (79 MB, M1 or later)
+- **[Download for Mac with an Intel chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac-intel.zip)** (82 MB)
+- **[Download for Windows](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-windows.zip)** (88 MB, 64-bit)
+- **[Download for Linux](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-linux.tar.gz)** (79 MB, 64-bit Intel or AMD)
 
 Not sure which Mac you have? Open the Apple menu and choose **About This Mac**.
+
+### New in 0.6.0
+
+- From battle 3 on, the stages change while you fight: the mire rises, fog rolls in, the ground splits open. The enemies get hurt too, so lure them.
+- Watch for champions, ambushes from behind, and allies who join you for a while.
+- New jump moves open as you win: stomp on heads, shoot back harder after a dodge, and slam down with **Space** in the air.
+- Jump pads and coins in the air on the walks between waves.
+- Battles 4 to 8 are easier and pay more gold.
+
+![Changing stages](images/changing-stages.png)
 
 ### New in 0.5.0
 
 - Pick your battles on an interactive map. The small button in its corner brings the list back.
-- Jump with **Space**. Green arrows on the floor mean "jump this": 11 bosses have an attack you can leap over.
+- Jump with **Space**. 11 bosses have an attack you can leap over.
 - Walk on between waves, with coins and mana along the way, and try four side stages without a boss.
 - A training yard with dummies that show your damage per second. Open it from the Legion tab.
 - A new late boss: a mech. Bring it back to life and you can climb in and use its laser and wave.
@@ -54,6 +64,7 @@ Your saved games carry over. Summon slots open by the battles you have already w
 | Summon units | 1 to 6 |
 | Move | W A S D |
 | Jump | Space |
+| Slam (after battle 4) | Space again in the air |
 | Aim | Mouse |
 | Staff attack | Hold left click |
 | Skills | Q E R F |

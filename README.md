@@ -4,27 +4,30 @@ You are a mage. Summon your legion, fight waves and bosses, then choose: bring t
 
 ![Title screen](images/title.png)
 
-## Download (version 0.4.0)
+## Download (version 0.5.0)
 
-- **[Download for Mac with an Apple chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac.zip)** (75 MB, M1 or later)
-- **[Download for Mac with an Intel chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac-intel.zip)** (78 MB)
-- **[Download for Windows](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-windows.zip)** (84 MB, 64-bit)
-- **[Download for Linux](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-linux.tar.gz)** (75 MB, 64-bit Intel or AMD)
+- **[Download for Mac with an Apple chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac.zip)** (77 MB, M1 or later)
+- **[Download for Mac with an Intel chip](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-mac-intel.zip)** (80 MB)
+- **[Download for Windows](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-windows.zip)** (86 MB, 64-bit)
+- **[Download for Linux](https://github.com/natekalos/rebirth-legion-downloads/raw/main/RebirthLegion-linux.tar.gz)** (77 MB, 64-bit Intel or AMD)
 
 Not sure which Mac you have? Open the Apple menu and choose **About This Mac**.
 
-### New in 0.4.0
+### New in 0.5.0
 
-- Eight very late stages, for 23 battles in all: four futuristic ones, then four out in the galaxy.
-- Bosses now have their own fighting mechanic to beat. Watch for the hint under the boss's health bar.
-- Eight new units, four machine and four cosmic, that join after battles 15 and 19.
-- Six new staffs, six armor sets and twelve accessories in the same style.
-- Units can now reach level 60.
-- Clearer screens: level up ten at once, recruit ten at once, and hints on what to do next.
+- Pick your battles on an interactive map. The small button in its corner brings the list back.
+- Jump with **Space**. Green arrows on the floor mean "jump this": 11 bosses have an attack you can leap over.
+- Walk on between waves, with coins and mana along the way, and try four side stages without a boss.
+- A training yard with dummies that show your damage per second. Open it from the Legion tab.
+- A new late boss: a mech. Bring it back to life and you can climb in and use its laser and wave.
+- Every unit and your team have a power level, and each battle shows how much power it is made for.
+- You start with one summon slot and open more by winning battles. The stronger skills cost more gold.
+- One boss at a time in your team.
+- A new recruit screen, and a proper entrance for legendary units.
 
-Your saved games carry over.
+Your saved games carry over. Summon slots open by the battles you have already won, and units that no longer fit wait on the bench.
 
-![Late stages](images/late-stages.png)
+![Map](images/map.png)
 
 ## Install on a Mac
 
@@ -50,9 +53,11 @@ Your saved games carry over.
 | --- | --- |
 | Summon units | 1 to 6 |
 | Move | W A S D |
+| Jump | Space |
 | Aim | Mouse |
 | Staff attack | Hold left click |
 | Skills | Q E R F |
+| Climb in or out of the mech | G |
 | Pause | Esc |
 
 Full screen is in **Settings** on the title screen.
